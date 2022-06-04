@@ -1,5 +1,26 @@
 # SpiralLinux Documentation
 
+## How to create a bootable SpiralLinux USB stick
+
+### In Windows:
+
+1. https://etcher.io
+2. https://www.ventoy.net/en/index.html
+3. http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
+
+> ***Important note:*** **The "Rufus" and "LinuxLive USB Creator (LiLi)" tools for Windows are NOT recommended due to many reports of failure.**
+
+### In Linux:
+
+- https://etcher.io
+- https://wiki.gnome.org/Apps/MultiWriter
+- http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
+- https://en.opensuse.org/SDB:Live_USB_stick#Using_SUSE_Studio_Image_Writer
+- https://www.ventoy.net/en/index.html
+- ***Advanced users only:*** `sudo dd if=SpiralLinux_xxxxxxxxxxxxxxxxx.iso of=/dev/sdX` 
+
+
+
 ## Updating and upgrading SpiralLinux
 
 ### Updates within a Debian Stable release lifecycle
@@ -36,6 +57,8 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
+
+
 
 ## About the SpiralLinux "Builder" edition
 

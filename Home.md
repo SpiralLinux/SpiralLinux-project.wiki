@@ -20,7 +20,9 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
 
 ### Switching from Debian Stable to the Testing or Unstable branch
+
 ***Important:*** _Debian's Testing and Unstable branches may work very well for some users' needs, but they do not claim to be stable releases and should only be used with extra care by experienced users._
+
 1. In the Synaptic **Settings > Repositories** interface, disable all of the repositories in the **Debian Software** tab
 ![2](https://user-images.githubusercontent.com/2692138/171967895-f2c35d63-d549-4322-b0e7-83bf37262d01.png)
 2. In the **Other Software** tab disable all repositories and then enable the **Debian Testing** or **Debian Sid ("Unstable")** repository
@@ -29,7 +31,9 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
 
 ### Updating a Debian Testing or Unstable system
+
 ***Important:*** _Debian's Testing and Unstable branches may work very well for some users' needs, but they do not claim to be stable releases and should only be used with extra care by experienced users._
+
 In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
 

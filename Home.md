@@ -1,5 +1,38 @@
 # SpiralLinux Documentation
 
+## Updating and upgrading SpiralLinux
+
+### Updates within a Debian Stable release lifecycle
+In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
+![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
+
+### Upgrading to a major new Debian Stable release
+1. In the Synaptic **Settings > Repositories** interface, disable all of the repositories in the **Debian Software** tab
+![2](https://user-images.githubusercontent.com/2692138/171967895-f2c35d63-d549-4322-b0e7-83bf37262d01.png)
+2. In the **Other Software** tab disable all repositories and then enable the **Debian Stable (for upgrades)** repository
+![3](https://user-images.githubusercontent.com/2692138/171967989-dbb83755-4ebe-4650-862f-1fe8a6b0afaf.png)
+3. Back in the main Synaptic interface, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
+![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
+4. After rebooting into the upgrades system, re-enable these repositories
+![4](https://user-images.githubusercontent.com/2692138/171968056-b4a11a07-c07f-47c3-b368-f58f01fc590e.png)
+![5](https://user-images.githubusercontent.com/2692138/171968060-0e54012d-419d-4091-801a-8bab87c32561.png)
+5. If Backports are needed, re-enable the repository and update it with the new Debian release name
+![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
+
+### Switching from Debian Stable to the Testing or Unstable branch
+***Important:*** _Debian's Testing and Unstable branches may work very well for some users' needs, but they do not claim to be stable releases and should only be used with extra care by experienced users._
+1. In the Synaptic **Settings > Repositories** interface, disable all of the repositories in the **Debian Software** tab
+![2](https://user-images.githubusercontent.com/2692138/171967895-f2c35d63-d549-4322-b0e7-83bf37262d01.png)
+2. In the **Other Software** tab disable all repositories and then enable the **Debian Testing** or **Debian Sid ("Unstable")** repository
+![7](https://user-images.githubusercontent.com/2692138/171968387-4a7a1685-3ea0-44c2-bca2-22ce8b1c56c8.png)
+3. Back in the main Synaptic interface, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
+![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
+
+### Updating a Debian Testing or Unstable system
+***Important:*** _Debian's Testing and Unstable branches may work very well for some users' needs, but they do not claim to be stable releases and should only be used with extra care by experienced users._
+In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
+![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
+
 ## About the SpiralLinux "Builder" edition
 
 The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlike the other SpiralLinux editions, the "Builder" spin is not at all polished, intended instead as a base for experienced users to build on and configure according to their preferences. It basically contains a bare IceWM shell, a web browser, a graphical text editor, a few GUI configuration tools, and the Calamares installer. Many of the low-level packages and configurations are already present, leaving the experienced user to install additional programs and configure the theming.

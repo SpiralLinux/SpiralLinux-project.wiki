@@ -66,3 +66,9 @@ The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlik
 
 **Download SpiralLinux "Builder"**
 - https://sourceforge.net/projects/spirallinux/files/11.220603/SpiralLinux_Builder_11.220603_x86-64.iso/download
+
+
+
+## FAQs
+- Why does the GRUB bootloader entry say "Debian (SpiralLinux...) GNU/Linux"?
+     - Debian's version of GRUB for EFI is hard-coded to look for the bootloader name `debian`, and so the GRUB entry needs to start with the the word "Debian". The "GNU/Linux" bit is added by the Debian GRUB scripts and can not be easily removed. At any rate, SpiralLinux _is_ Debian, so it is not a priority to remove all references to that fact.

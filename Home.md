@@ -59,6 +59,12 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
 
 
+## Working with Btrfs snapshots and rollbacks
+
+- By default SpiralLinux uses Btrfs with a subvolume layout conducive to booting read-only snapshots and performing proper rollbacks.
+- Package additions or removals via `apt` will automatically trigger the creation of a snapshot via the Snapper mechanism, and these can optionally be managed with the **Snapper GUI** tool.
+- In the rare event that the system becomes unbootable, use the **SpiralLinux snapshots** section of the GRUB boot menu to select a working snapshot, taking note of the snapshot number, and boot into it. If needed the **Snapper GUI** tool will also be available in the snapshot system to determine which snapshot number to use for the rollback. Then to perform the rollback open a terminal and run: `sudo snapper-rollback X` where `X` is the number of the snapshot to rollback to.
+
 
 ## About the SpiralLinux "Builder" edition
 

@@ -64,7 +64,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 - By default SpiralLinux uses Btrfs with a subvolume layout conducive to booting read-only snapshots and performing proper rollbacks.
 - Package additions or removals via `apt` will automatically trigger the creation of a snapshot via the Snapper mechanism, and these can optionally be managed with the **Snapper GUI** tool.
 - In the rare event that the system becomes unbootable, use the **SpiralLinux snapshots** section of the GRUB boot menu to select a working snapshot, taking note of the snapshot number, and boot into it. If needed the **Snapper GUI** tool will also be available in the snapshot system to determine which snapshot number to use for the rollback. Then to perform the rollback open a terminal and run: `sudo snapper-rollback X` where `X` is the number of the snapshot to rollback to.
-     - ***Note:*** _After performing a rollback, the Plasma applications menu may still be using an old cached version of the available applications. To regenerate it the Synaptic package manager can be used to add or remove applications, or else by running the command: `sudo update-desktop-database`
+     - ***Note:*** _After performing a rollback, the Plasma applications menu may still be using an old cached version of the available applications. To regenerate it the Synaptic package manager can be used to add or remove applications, or else by running the command: `sudo update-desktop-database`_
 
 
 ## About the SpiralLinux "Builder" edition

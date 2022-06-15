@@ -39,6 +39,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![5](https://user-images.githubusercontent.com/2692138/171968060-0e54012d-419d-4091-801a-8bab87c32561.png)
 5. If Backports are needed, re-enable the repository and update it with the new Debian release name
 ![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
+6. Disable the **Debian Stable (for upgrades)** repository
 
 ### Switching from Debian Stable to the Testing or Unstable branch
 

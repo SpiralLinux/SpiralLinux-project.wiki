@@ -34,7 +34,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![3](https://user-images.githubusercontent.com/2692138/171967989-dbb83755-4ebe-4650-862f-1fe8a6b0afaf.png)
 3. Back in the main Synaptic interface, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
-4. After rebooting into the upgrades system, re-enable these repositories
+4. After rebooting into the upgraded system, re-enable these repositories:
 ![4](https://user-images.githubusercontent.com/2692138/171968056-b4a11a07-c07f-47c3-b368-f58f01fc590e.png)
 ![5](https://user-images.githubusercontent.com/2692138/171968060-0e54012d-419d-4091-801a-8bab87c32561.png)
 5. If Backports are needed, re-enable the repository and update it with the new Debian release name

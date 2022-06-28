@@ -80,3 +80,5 @@ The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlik
 ## FAQs
 - Why does the GRUB bootloader entry say "Debian (SpiralLinux...) GNU/Linux"?
      - Debian's version of GRUB for EFI is hard-coded to look for the bootloader name `debian`, and so the GRUB entry needs to start with the the word "Debian". The "GNU/Linux" bit is added by the Debian GRUB scripts and can not be easily removed. At any rate, SpiralLinux _is_ Debian, so it is not a priority to remove all references to that fact.
+- Why is the clock not using 24h format?
+     - Some editions of SpiralLinux use a custom time/date format. Simply use the desktop environment's settings to disable the custom format and/or specifically enable 24h time format.

@@ -69,8 +69,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ## How to install non-English input methods?
 
 Please see this guide created by an Asian user:
-
-https://github.com/CicadaSeventeen/debian-input-method-guide
+- https://github.com/CicadaSeventeen/debian-input-method-guide
 
 
 ## About the SpiralLinux "Builder" edition

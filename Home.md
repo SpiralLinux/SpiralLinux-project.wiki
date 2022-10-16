@@ -66,13 +66,18 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
      - ***Note:*** _After performing a rollback, the Plasma applications menu may still be using an old cached version of the available applications. To regenerate it the Synaptic package manager can be used to add or remove applications, or else by running the command:_ `sudo update-desktop-database`
 
 
+## How to install non-English input methods?
+
+Please see this guide from a native Asian user:
+https://github.com/CicadaSeventeen/debian-input-method-guide
+
+
 ## About the SpiralLinux "Builder" edition
 
 The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlike the other SpiralLinux editions, the "Builder" spin is not at all polished, intended instead as a base for experienced users to build on and configure according to their preferences. It basically contains a bare IceWM shell, a web browser, a graphical text editor, a few GUI configuration tools, and the Calamares installer. Many of the low-level packages and configurations are already present, leaving the experienced user to install additional programs and configure the theming.
 
 **Download SpiralLinux "Builder"**
 - https://sourceforge.net/projects/spirallinux/files/11.220925/SpiralLinux_Builder_11.220925_x86-64.iso/download
-
 
 
 ## FAQs

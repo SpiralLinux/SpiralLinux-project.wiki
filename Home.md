@@ -38,6 +38,8 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 5. If Backports are needed, re-enable the repository and update it with the new Debian release name
 ![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
 6. Disable the **Debian Stable (for upgrades)** repository
+![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
+
 
 ### Switching from Debian Stable to the Testing or Unstable branch
 

@@ -87,3 +87,6 @@ The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlik
      - Debian's version of GRUB for EFI is hard-coded to look for the bootloader name `debian`, and so the GRUB entry needs to start with the the word "Debian". The "GNU/Linux" bit is added by the Debian GRUB scripts and can not be easily removed. At any rate, SpiralLinux _is_ Debian, so it is not a priority to remove all references to that fact.
 - Why is the clock not using 24h format?
      - Some editions of SpiralLinux use a custom time/date format. Simply use the desktop environment's settings to disable the custom format and/or specifically enable 24h time format.
+- Why doesn't `Caps Lock` work?
+     - It is configured by default to work as a keyboard layout switcher while pressed. To return to the normal `Caps Lock` behavior it can be changed in the desktop environment's keyboard layout options, for example:
+![Screenshot from 2023-07-08 13-52-25](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/e184583e-8980-43d0-a605-eb67070773de)

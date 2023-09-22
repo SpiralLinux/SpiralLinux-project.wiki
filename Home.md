@@ -2,12 +2,12 @@
 
 ## How to create a bootable SpiralLinux USB stick
 
+> ⚠️ ***Important note:*** Rufus, LinuxLive USB Creator (LiLi), Ventoy, and Unetbootin are **NOT** recommended due to many reports of failure.
+
 ### In Windows:
 
 1. https://etcher.io
 2. http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
-
-> ***Important note:*** **"Rufus", "LinuxLive USB Creator (LiLi)", and "Ventoy" for Windows are NOT recommended due to many reports of failure.**
 
 ### In Linux:
 

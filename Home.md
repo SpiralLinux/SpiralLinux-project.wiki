@@ -40,7 +40,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 6. Disable the **Debian Stable (for upgrades)** repository
 ![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
 
-> ⚠️ ***Important note:*** The Debian 12 version of the "Software & Updates" GUI tool has a significant unhandled bug that prevents it from enabling the Debian Security updates repository.[^2] [^3] Additionally, there is a new `non-free-firmware` Debian repository component that needs to be enabled manually. Users that have upgraded to Debian 12 with Synaptic and the "Software & Updates" GUI should use the file manager's "Edit as root" function that is provided by default in all editions of SpiralLinux to replace the contents of `/etc/apt/sources.list` with the following:
+> ⚠️ ***Important note:*** The Debian 12 version of the "Software & Updates" GUI tool has a significant unhandled bug that prevents it from enabling the Debian Security updates repository. Additionally, there is a new `non-free-firmware` Debian repository component that needs to be enabled manually. Users that have upgraded to Debian 12 with Synaptic and the "Software & Updates" GUI should use the file manager's "Edit as root" function that is provided by default in all editions of SpiralLinux to replace the contents of `/etc/apt/sources.list` with the following:
 ```
 deb https://deb.debian.org/debian/ bookworm main contrib non-free non-free-firmware
 

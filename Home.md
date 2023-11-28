@@ -90,7 +90,7 @@ Please see this guide created by an Asian user:
 The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlike the other SpiralLinux editions, the "Builder" spin is not at all polished, intended instead as a base for experienced users to build on and configure according to their preferences. It basically contains a bare IceWM shell, a web browser, a graphical text editor, a few GUI configuration tools, and the Calamares installer. Many of the low-level packages and configurations are already present, leaving the experienced user to install additional programs and configure the theming.
 
 **Download SpiralLinux "Builder"**
-- https://sourceforge.net/projects/spirallinux/files/12.231008/SpiralLinux_Builder_12.231008_x86-64.iso/download
+- https://sourceforge.net/projects/spirallinux/files/12.231120/SpiralLinux_Builder_12.231120_x86-64.iso/download
 
 
 ## FAQs
@@ -100,4 +100,4 @@ The SpiralLinux "Builder" edition is **_not_** appropriate for most users. Unlik
      - Some editions of SpiralLinux use a custom time/date format. Simply use the desktop environment's settings to disable the custom format and/or specifically enable 24h time format.
 - Why doesn't `Caps Lock` work?
      - It is configured by default to work as a keyboard layout switcher while pressed. To return to the normal `Caps Lock` behavior it can be changed in the desktop environment's keyboard layout options, for example:
-![Screenshot from 2023-07-08 13-52-25](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/e184583e-8980-43d0-a605-eb67070773de)
+![252053120-e184583e-8980-43d0-a605-eb67070773de](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/cefebaa5-6e36-4ce2-aa95-e25aa9b028d9)

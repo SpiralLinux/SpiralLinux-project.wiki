@@ -7,7 +7,8 @@
 ### In Windows:
 
 1. https://etcher.io
-2. http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
+2. https://win32diskimager.org
+3. http://wiki.rosalab.com/en/index.php/ROSA_ImageWriter
 
 ### In Linux:
 

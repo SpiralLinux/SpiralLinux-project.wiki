@@ -50,7 +50,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
 
 #### After upgrading to Debian 13 ("Trixie")
-> ⚠️ ***Important:*** The "Software & Updates" GUI has been removed from Debian 13 ("Trixie"), and the previously installed version fails to run. Please perform the following steps to restore GUI repository editing capabilities and enable necessary repositories for your upgraded Debian 13 installation:
+> ⚠️ ***Important:*** The ***Software & Updates*** GUI has been removed from Debian 13 ("Trixie"), and the previously installed version fails to run. Please perform the following steps to restore GUI repository editing capabilities and enable necessary repositories for your upgraded Debian 13 installation:
 
 **Remove old packages:** In Synaptic do a package search for `software-properties` and uninstall the three previously installed matching packages. If it throws this error screen...
 

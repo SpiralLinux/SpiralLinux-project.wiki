@@ -27,18 +27,25 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
 
 ### Upgrading to a major new Debian Stable release
+
+#### To begin the upgrade:
 1. In the Synaptic **Settings > Repositories** interface, disable all of the repositories in the **Debian Software** tab
 ![2](https://user-images.githubusercontent.com/2692138/171967895-f2c35d63-d549-4322-b0e7-83bf37262d01.png)
 2. In the **Other Software** tab disable all repositories and then enable the **Debian Stable (for upgrades)** repository
 ![3](https://user-images.githubusercontent.com/2692138/171967989-dbb83755-4ebe-4650-862f-1fe8a6b0afaf.png)
 3. Back in the main Synaptic interface, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
-4. After rebooting into the upgraded system, re-enable these repositories:
+
+#### After the upgrade:
+> ⚠️ ***Important:*** First follow these instructions:
+> https://github.com/SpiralLinux/SpiralLinux-project/wiki#after-upgrading-to-debian-13-trixie
+
+1. After rebooting into the upgraded system, re-enable these repositories:
 ![4](https://user-images.githubusercontent.com/2692138/171968056-b4a11a07-c07f-47c3-b368-f58f01fc590e.png)
 ![5](https://user-images.githubusercontent.com/2692138/171968060-0e54012d-419d-4091-801a-8bab87c32561.png)
-5. If Backports are needed, re-enable the repository and update it with the new Debian release name
+2. If Backports are needed, re-enable the repository and update it with the new Debian release name
 ![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
-6. Disable the **Debian Stable (for upgrades)** repository
+3. Disable the **Debian Stable (for upgrades)** repository
 ![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
 
 #### After upgrading to Debian 13 ("Trixie")
@@ -76,6 +83,15 @@ After uninstalling the above-mentioned old packages, the ***Settings*** **>** **
 Finally, reorder the other pre-existing repositories, disable the `stable` distribution, and change all occurrences of `bookworm` to `trixie` so that it looks like this:
 
 <img width="840" height="472" alt="repos" src="https://github.com/user-attachments/assets/61167373-31e0-45d9-9470-a9606231a7a0" />
+
+##### Method #2 – Install the advanced ***Software & Updates*** GUI from Debian Sid
+
+Download and install these DEB files from Debian Sid in the following order:
+1. https://packages.debian.org/sid/all/software-properties-common/download
+2. https://packages.debian.org/sid/all/python3-software-properties/download
+3. https://packages.debian.org/sid/all/software-properties-gtk/download
+
+Now you can follow the original steps #4 - #6 in the instructions: https://github.com/SpiralLinux/SpiralLinux-project/wiki/Home/_edit#upgrading-to-a-major-new-debian-stable-release.
 
 
 

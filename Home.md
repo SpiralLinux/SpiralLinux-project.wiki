@@ -44,29 +44,34 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 #### After upgrading to Debian 13 ("Trixie")
 > ⚠️ ***Important:*** The "Software & Updates" GUI has been removed from Debian 13 ("Trixie"), and the previously installed version fails to run. Please perform the following steps to restore GUI repository editing capabilities and enable necessary repositories for your upgraded Debian 13 installation:
 
-**Remove old packages:** In Synaptic do a package search for `software-properties` and uninstall the three previously installed matching packages. If it throws this error screen simply click ***Close*** and then click the ***Apply*** button again to uninstall the three packages. Then select one of these methods:
+**Remove old packages:** In Synaptic do a package search for `software-properties` and uninstall the three previously installed matching packages. If it throws this error screen...
+
+<img width="396" height="254" alt="error" src="https://github.com/user-attachments/assets/80582f81-39c6-4901-b90b-10780a84083e" />
+
+...simply click ***Close*** and then click the ***Apply*** button again to uninstall the three packages. Then select one of these methods:
 
 ##### Method #1 – Use the Synaptic ***Repositories*** GUI
 After uninstalling the above-mentioned old packages, the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
 
+----------
 > **URI:** `https://security.debian.org/`
 >
 > **Distribution:** `trixie-security`
 >
 > **Section(s):** `main contrib non-free non-free-firmware`
-
+----------
 > **URI:** `https://deb.debian.org/debian/`
 >
 > **Distribution:** `trixie-updates`
 >
 > **Section(s):** `main contrib non-free non-free-firmware`
-
+----------
 > **URI:** `https://deb.debian.org/debian/`
 >
 > **Distribution:** `trixie`
 >
 > **Section(s):** `main contrib non-free non-free-firmware`
-
+----------
 
 ### Switching from Debian Stable to the Testing or Unstable branch
 

@@ -45,9 +45,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 ...simply click ***Close*** and again click the ***Apply*** button to uninstall the three selected packages.
 
-Now the ***Settings*** **>** ***Repositories*** GUI will work.
-
-Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
+Now the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the necessary Debian 13 repositories as follows:
 
 ----------
 > **URI:** `https://security.debian.org/`

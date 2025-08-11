@@ -71,7 +71,7 @@ Click the ***New*** button and add the following Debian 13 ("Trixie") repositori
 
 Finally, reorder the other pre-existing repositories, disable the `stable` distribution, and change all occurrences of `bookworm` to `trixie` so that it looks like this:
 
-<img width="1024" height="575" alt="Screenshot at 2025-08-11 13-04-43" src="https://github.com/user-attachments/assets/755b642c-e90d-4adc-95f3-a462ddcdb80d" />
+<img width="75%" alt="Screenshot at 2025-08-11 13-04-43" src="https://github.com/user-attachments/assets/755b642c-e90d-4adc-95f3-a462ddcdb80d" />
 
 
 

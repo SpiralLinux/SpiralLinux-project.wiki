@@ -50,7 +50,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 ...simply click ***Close*** and then click the ***Apply*** button again to uninstall the three packages. Then select one of these methods:
 
-##### Method #1 – Use the Synaptic ***Repositories*** GUI
+##### Method #1 – Use the Synaptic ***Repositories*** basic GUI
 After uninstalling the above-mentioned old packages, the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
 
 ----------
@@ -72,6 +72,12 @@ After uninstalling the above-mentioned old packages, the ***Settings*** **>** **
 >
 > **Section(s):** `main contrib non-free non-free-firmware`
 ----------
+
+Finally, reorder the other pre-existing repositories, disable the `stable` distribution, and change all occurrences of `bookworm` to `trixie` so that it looks like this:
+
+<img width="840" height="472" alt="repos" src="https://github.com/user-attachments/assets/61167373-31e0-45d9-9470-a9606231a7a0" />
+
+
 
 ### Switching from Debian Stable to the Testing or Unstable branch
 

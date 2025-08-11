@@ -41,16 +41,31 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 6. Disable the **Debian Stable (for upgrades)** repository
 ![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
 
-> ⚠️ ***Important note:*** The Debian 12 version of the "Software & Updates" GUI tool has a significant unhandled bug that prevents it from enabling the Debian Security updates repository. Additionally, there is a new `non-free-firmware` Debian repository component that needs to be enabled manually. Users that have upgraded to Debian 12 with Synaptic and the "Software & Updates" GUI should use the file manager's "Edit as root" function that is provided by default in all editions of SpiralLinux to replace the contents of `/etc/apt/sources.list` with the following:
-```
-deb https://deb.debian.org/debian/ bookworm main contrib non-free non-free-firmware
+#### After upgrading to Debian 13 ("Trixie")
+> ⚠️ ***Important:*** The "Software & Updates" GUI has been removed from Debian 13 ("Trixie"), and the previously installed version fails to run. Please perform the following steps to restore GUI repository editing capabilities and enable necessary repositories for your upgraded Debian 13 installation:
 
-deb https://security.debian.org/ bookworm-security main contrib non-free non-free-firmware
+**Remove old packages:** In Synaptic do a package search for `software-properties` and uninstall the three previously installed matching packages. If it throws this error screen simply click ***Close*** and then click the ***Apply*** button again to uninstall the three packages. Then select one of these methods:
 
-deb https://deb.debian.org/debian/ bookworm-updates main contrib non-free non-free-firmware
+##### Method #1 – Use the Synaptic ***Repositories*** GUI
+After uninstalling the above-mentioned old packages, the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
 
-deb https://deb.debian.org/debian/ bookworm-backports main contrib non-free non-free-firmware  #Debian Bookworm Backports
-```
+> **URI:** `https://security.debian.org/`
+>
+> **Distribution:** `trixie-security`
+>
+> **Section(s):** `main contrib non-free non-free-firmware`
+
+> **URI:** `https://deb.debian.org/debian/`
+>
+> **Distribution:** `trixie-updates`
+>
+> **Section(s):** `main contrib non-free non-free-firmware`
+
+> **URI:** `https://deb.debian.org/debian/`
+>
+> **Distribution:** `trixie`
+>
+> **Section(s):** `main contrib non-free non-free-firmware`
 
 
 ### Switching from Debian Stable to the Testing or Unstable branch

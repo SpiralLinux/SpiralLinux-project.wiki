@@ -38,6 +38,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 #### After the upgrade:
 > ⚠️ ***Important:*** First follow these instructions:
+>
 > https://github.com/SpiralLinux/SpiralLinux-project/wiki#after-upgrading-to-debian-13-trixie
 
 1. After rebooting into the upgraded system, re-enable these repositories:
@@ -91,8 +92,8 @@ Download and install these DEB files from Debian Sid in the following order:
 2. https://packages.debian.org/sid/all/python3-software-properties/download
 3. https://packages.debian.org/sid/all/software-properties-gtk/download
 
-Now you can follow the original steps #4 - #6 in the instructions: https://github.com/SpiralLinux/SpiralLinux-project/wiki/Home/_edit#upgrading-to-a-major-new-debian-stable-release.
-
+Now you can follow the original steps #4 - #6 in the instructions:
+> https://github.com/SpiralLinux/SpiralLinux-project/wiki#after-the-upgrade
 
 
 ### Switching from Debian Stable to the Testing or Unstable branch

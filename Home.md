@@ -36,18 +36,6 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 3. Back in the main Synaptic interface, **Reload** the package lists and then **Mark All Upgrades** and hit **Apply**
 ![1](https://user-images.githubusercontent.com/2692138/171967761-655c00d2-b75d-4d00-a481-9b0f3cc27a42.png)
 
-#### After the upgrade:
-> ⚠️ ***Important:*** First follow these instructions:  
-> https://github.com/SpiralLinux/SpiralLinux-project/wiki#after-upgrading-to-debian-13-trixie
-
-1. After rebooting into the upgraded system, re-enable these repositories:
-![4](https://user-images.githubusercontent.com/2692138/171968056-b4a11a07-c07f-47c3-b368-f58f01fc590e.png)
-![5](https://user-images.githubusercontent.com/2692138/171968060-0e54012d-419d-4091-801a-8bab87c32561.png)
-2. If Backports are needed, re-enable the repository and update it with the new Debian release name
-![6](https://user-images.githubusercontent.com/2692138/171968114-2ebf8235-3265-461f-918a-da3e18a5813b.png)
-3. Disable the **Debian Stable (for upgrades)** repository
-![7](https://github.com/SpiralLinux/SpiralLinux-project/assets/2692138/0b705e2d-b80a-4189-9618-8a26fc82becb)
-
 #### After upgrading to Debian 13 ("Trixie")
 > ⚠️ ***Important:*** The ***Software & Updates*** GUI has been removed from Debian 13 ("Trixie"), and the previously installed version fails to run. Please perform the following steps to restore GUI repository editing capabilities and enable necessary repositories for your upgraded Debian 13 installation:
 
@@ -55,10 +43,7 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 <img width="396" height="254" alt="error" src="https://github.com/user-attachments/assets/80582f81-39c6-4901-b90b-10780a84083e" />
 
-...simply click ***Close*** and then click the ***Apply*** button again to uninstall the three packages. Then select one of these methods:
-
-##### Method #1 – Use the Synaptic ***Repositories*** basic GUI
-After uninstalling the above-mentioned old packages, the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
+...simply click ***Close*** and again click the ***Apply*** button to uninstall the three selected packages. Now the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
 
 ----------
 > **URI:** `https://security.debian.org/`
@@ -82,17 +67,9 @@ After uninstalling the above-mentioned old packages, the ***Settings*** **>** **
 
 Finally, reorder the other pre-existing repositories, disable the `stable` distribution, and change all occurrences of `bookworm` to `trixie` so that it looks like this:
 
-<img width="840" height="472" alt="repos" src="https://github.com/user-attachments/assets/61167373-31e0-45d9-9470-a9606231a7a0" />
+<img width="1024" height="575" alt="Screenshot at 2025-08-11 13-04-43" src="https://github.com/user-attachments/assets/755b642c-e90d-4adc-95f3-a462ddcdb80d" />
 
-##### Method #2 – Install the advanced ***Software & Updates*** GUI from Debian Sid
 
-Download and install these DEB files from Debian Sid in the following order:
-1. https://packages.debian.org/sid/all/python3-software-properties/download
-2. https://packages.debian.org/sid/all/software-properties-common/download
-3. https://packages.debian.org/sid/all/software-properties-gtk/download
-
-Now you can follow the original steps in the instructions:  
-https://github.com/SpiralLinux/SpiralLinux-project/wiki#after-the-upgrade
 
 
 ### Switching from Debian Stable to the Testing or Unstable branch

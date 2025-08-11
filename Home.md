@@ -43,7 +43,11 @@ In Synaptic, **Reload** the package lists and then **Mark All Upgrades** and hit
 
 <img width="396" height="254" alt="error" src="https://github.com/user-attachments/assets/80582f81-39c6-4901-b90b-10780a84083e" />
 
-...simply click ***Close*** and again click the ***Apply*** button to uninstall the three selected packages. Now the ***Settings*** **>** ***Repositories*** GUI will work. Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
+...simply click ***Close*** and again click the ***Apply*** button to uninstall the three selected packages.
+
+Now the ***Settings*** **>** ***Repositories*** GUI will work.
+
+Click the ***New*** button and add the following Debian 13 ("Trixie") repositories:
 
 ----------
 > **URI:** `https://security.debian.org/`
